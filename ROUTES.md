@@ -11,7 +11,7 @@
 
 /API/stocks GET Pull up a list of stocks and price history.
 /API/user/:user-id/portfolio GET Pull up user's portfolio.
-/API/
+/API/transaction/ 
 
 
 
